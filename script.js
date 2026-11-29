@@ -12,7 +12,9 @@ function renderApps(filter = "all") {
       ? `<a class="download-link" href="${escapeAttr(app.downloadUrl)}" target="_blank" rel="noopener">APK indir <span>↓</span></a>`
       : `<span class="disabled-link">Henüz yayında değil</span>`;
     return `<article class="app-card">
-      <div class="card-top"><div class="app-icon-small ${escapeAttr(app.color)}">${escapeHtml(app.icon)}</div><span class="status ${available ? "status-live" : ""}"><i></i>${status}</span></div>
+      <div class="card-top">${app.image
+  ? `<img class="app-icon-image" src="${escapeAttr(app.image)}" alt="${escapeAttr(app.name)} simgesi">`
+  : `<div class="app-icon-small ${escapeAttr(app.color)}">${escapeHtml(app.icon)}</div>`}<span class="status ${available ? "status-live" : ""}"><i></i>${status}</span></div>
       <div class="app-category">${escapeHtml(app.category)}</div>
       <h3>${escapeHtml(app.name)}</h3>
       <p>${escapeHtml(app.description)}</p>

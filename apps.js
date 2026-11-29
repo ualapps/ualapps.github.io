@@ -17,6 +17,7 @@ window.UAL_APPS = [
   {
     id: "kartlarim",
     name: "Kartlarım",
+    image: "assets/Kartlar%C4%B1m.png",
     category: "Finans ve takip",
     description: "Kredi kartı ekstrelerini, ödeme tarihlerini ve borç takibini düzenlemeye yönelik uygulama.",
     version: "Geliştirme aşamasında",
@@ -27,7 +28,7 @@ window.UAL_APPS = [
   },
   {
     id: "yazboz",
-    name: "101 Yazboz",
+    name: "YazBoz",
     category: "Oyun ve skor takibi",
     description: "101 Okey oyunları için oyuncu, el ve puan takibi sunmayı hedefleyen yazboz uygulaması.",
     version: "Planlama aşamasında",
@@ -37,8 +38,9 @@ window.UAL_APPS = [
     downloadUrl: ""
   },
   {
-    id: "borsa",
-    name: "Borsa Hesaplayıcı",
+    id: "portfoyum",
+    name: "Portföyüm",
+    image: "assets/Portf%C3%B6y%C3%BCm.png",
     category: "Finans ve portföy",
     description: "Yatırım portföyünü ve işlemleri tek ekranda takip etmeye yönelik Android uygulaması.",
     version: "Planlama aşamasında",

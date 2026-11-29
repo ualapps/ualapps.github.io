@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="GaleX uygulaması hakkında bilgi edinin.">
+  <title>GaleX | UAL-Apps</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 32px 20px;
+      color: #f5f3ff;
+      background:
+        radial-gradient(ellipse at top, #25204b 0%, #11111b 55%),
+        #11111b;
+      font-family: Arial, sans-serif;
+    }
+
+    main {
+      width: min(760px, 100%);
+      margin: 0 auto;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 36px;
+      color: #c4b5fd;
+      text-decoration: none;
+    }
+
+    .back-link:hover {
+      color: #fff;
+    }
+
+    .app-card {
+      padding: 36px;
+      border: 1px solid rgba(196, 181, 253, 0.2);
+      border-radius: 24px;
+      background: rgba(26, 25, 43, 0.88);
+      box-shadow: 0 24px 70px rgba(0, 0, 0, 0.28);
+    }
+
+    .app-icon {
+      width: 80px;
+      height: 80px;
+      object-fit: contain;
+      border-radius: 18px;
+      background: #fff;
+    }
+
+    h1 {
+      margin: 24px 0 8px;
+      font-size: clamp(2.2rem, 7vw, 3.5rem);
+    }
+
+    .category {
+      color: #a78bfa;
+      font-weight: 700;
+    }
+
+    .description {
+      max-width: 600px;
+      margin-top: 24px;
+      color: #d4d1e2;
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    .info {
+      margin-top: 32px;
+      padding: 20px;
+      border-radius: 16px;
+      background: rgba(255, 255, 255, 0.05);
+      color: #c7c3d7;
+      line-height: 1.6;
+    }
+
+    footer {
+      margin-top: 28px;
+      color: #9691a8;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+
+    @media (max-width: 520px) {
+      body {
+        padding: 22px 14px;
+      }
+
+      .app-card {
+        padding: 26px 22px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main>
+    <a class="back-link" href="index.html">← UAL-Apps ana sayfasına dön</a>
+
+    <section class="app-card">
+      <img
+        class="app-icon"
+        src="assets/galex-icon.png"
+        alt="GaleX uygulama logosu"
+      >
+
+      <h1>GaleX</h1>
+      <div class="category">Fotoğraf ve gizlilik</div>
+
+      <p class="description">
+        GaleX, UAL-Apps tarafından geliştirilen fotoğraf uygulamasıdır.
+        Uygulama hakkında daha fazla bilgi ve güncellemeler bu sayfada
+        paylaşılacaktır.
+      </p>
+
+      <div class="info">
+        <strong>Durum:</strong> Geliştiriliyor
+      </div>
+    </section>
+
+    <footer>© UAL-Apps</footer>
+  </main>
+</body>
+</html>

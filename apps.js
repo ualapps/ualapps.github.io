@@ -3,8 +3,9 @@
 // GitHub Releases üzerindeki APK bağlantısını ekleyin.
 window.UAL_APPS = [
   {
-    id: "pvg",
-    name: "GaleX",
+  id: "galex",
+  name: "GaleX",
+  image: "assets/galex-icon.png",
     category: "Fotoğraf ve gizlilik",
     description: "Klasör düzeni, tam ekran görüntüleme ve biyometrik klasör kilidi odaklı özel galeri projesi.",
     version: "Geliştirme aşamasında",

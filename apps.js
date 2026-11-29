@@ -4,7 +4,7 @@
 window.UAL_APPS = [
   {
     id: "pvg",
-    name: "PVG Gallery",
+    name: "GaleX",
     category: "Fotoğraf ve gizlilik",
     description: "Klasör düzeni, tam ekran görüntüleme ve biyometrik klasör kilidi odaklı özel galeri projesi.",
     version: "Geliştirme aşamasında",

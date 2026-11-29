@@ -17,7 +17,7 @@ function renderApps(filter = "all") {
     : `<div class="app-icon-small ${escapeAttr(app.color)}">${escapeHtml(app.icon)}</div>`}<span class="status ${available ? "status-live" : ""}"><i></i>${status}</span></div>
   <div class="app-category">${escapeHtml(app.category)}</div>
   <h3>${app.id === "galex"
-    ? `<a href="galex.html" style="color: inherit; text-decoration: none;">${escapeHtml(app.name)}</a>`
+    ? `<a class="card-detail-link" href="galex.html" style="color: inherit; text-decoration: none;">${escapeHtml(app.name)}</a>`
     : escapeHtml(app.name)}</h3>
   <p>${escapeHtml(app.description)}</p>
   <div class="card-bottom"><span class="version">${escapeHtml(app.version)}</span>${action}</div>

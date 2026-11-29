@@ -8,11 +8,11 @@ window.UAL_APPS = [
   image: "assets/galex-icon.png",
     category: "Fotoğraf ve gizlilik",
     description: "Klasör düzeni, tam ekran görüntüleme ve biyometrik klasör kilidi odaklı özel galeri projesi.",
-    version: "Geliştirme aşamasında",
-    status: "development",
+    version: "1.1",
+    status: "available",
     icon: "▧",
     color: "violet",
-    downloadUrl: ""
+    downloadUrl: "assets/galex-v1.1.apk",
   },
   {
     id: "kartlarim",

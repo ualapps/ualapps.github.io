@@ -18,3 +18,17 @@
     flex-shrink: 0;
     background: #ffffff;
 }
+.app-card {
+  position: relative;
+}
+
+.card-detail-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.app-card .download-link {
+  position: relative;
+  z-index: 1;
+}

@@ -11,16 +11,16 @@ function renderApps(filter = "all") {
     const action = available
       ? `<a class="download-link" href="${escapeAttr(app.downloadUrl)}" target="_blank" rel="noopener">APK indir <span>↓</span></a>`
       : `<span class="disabled-link">Henüz yayında değil</span>`;
-    const cardStart = app.id === "galex"
+    const cardStart = `<article class="app-card">`;
   ? `<a class="app-card" href="galex.html">`
   : `<article class="app-card">`;
-const cardEnd = app.id === "galex" ? `</a>` : `</article>`;
+const cardEnd = `</article>`;
     return `${cardStart}
       <div class="card-top">${app.image
   ? `<img class="app-icon-image" src="${escapeAttr(app.image)}" alt="${escapeAttr(app.name)} simgesi">`
   : `<div class="app-icon-small ${escapeAttr(app.color)}">${escapeHtml(app.icon)}</div>`}<span class="status ${available ? "status-live" : ""}"><i></i>${status}</span></div>
       <div class="app-category">${escapeHtml(app.category)}</div>
-      <h3>${escapeHtml(app.name)}</h3>
+      <h3>${app.id === "galex" ? `<a href="galex.html" style="color: inherit; text-decoration: none;">${escapeHtml(app.name)}</a>` : escapeHtml(app.name)}</h3>
       <p>${escapeHtml(app.description)}</p>
       <div class="card-bottom"><span class="version">${escapeHtml(app.version)}</span>${action}</div>
    ${cardEnd}`;

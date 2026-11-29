@@ -8,3 +8,13 @@
 .about{display:grid;grid-template-columns:220px 1fr;gap:65px;align-items:center;padding:55px 0 90px;border-top:1px solid var(--line)}.about-symbol{height:190px;border-radius:24px;background:radial-gradient(circle at 70% 25%,#9275ff66,transparent 45%),linear-gradient(145deg,#1d2942,#111827);display:grid;place-items:center;font-size:54px;font-weight:900;letter-spacing:-5px;border:1px solid var(--line)}.about-symbol span{color:#a995ff}.about h2{margin-top:12px}.about p{max-width:620px;line-height:1.9;margin-top:14px}.footer{min-height:85px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:15px}.footer>span{font-size:10px;color:#6f7d93}
 @media(max-width:760px){.wrap{width:min(100% - 36px,560px)}.site-header{height:72px}.site-header nav{display:none}.header-cta{font-size:10px;padding:9px 11px}.hero{grid-template-columns:1fr;gap:0;padding-top:65px}.hero h1{font-size:60px}.hero-art{height:350px;margin-top:10px}.stats{gap:10px}.stats div{padding-left:12px}.stats strong{font-size:14px}.stats span{font-size:9px}.apps-section{padding-top:75px;padding-bottom:70px}.section-heading h2,.about h2{font-size:32px}.app-grid{grid-template-columns:1fr}.about{grid-template-columns:1fr;gap:25px;padding-top:40px}.about-symbol{height:130px}.footer{flex-wrap:wrap;padding:20px 0}.footer>span{order:3;width:100%}}
 @media(max-width:390px){.hero h1{font-size:52px;letter-spacing:-3px}.hero-actions{gap:15px}.text-link{font-size:10px}.stats span{max-width:90px}}
+/* GaleX uygulama logosu */
+.app-icon-image {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border-radius: 12px;
+    display: block;
+    flex-shrink: 0;
+    background: #ffffff;
+}

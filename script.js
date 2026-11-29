@@ -11,7 +11,7 @@ function renderApps(filter = "all") {
     const action = available
       ? `<a class="download-link" href="${escapeAttr(app.downloadUrl)}" target="_blank" rel="noopener">APK indir <span>↓</span></a>`
       : `<span class="disabled-link">Henüz yayında değil</span>`;
-    return `<article class="app-card">
+    return `<a class="app-card" href="${app.id === "galex" ? "galex.html" : "#"}">
       <div class="card-top">${app.image
   ? `<img class="app-icon-image" src="${escapeAttr(app.image)}" alt="${escapeAttr(app.name)} simgesi">`
   : `<div class="app-icon-small ${escapeAttr(app.color)}">${escapeHtml(app.icon)}</div>`}<span class="status ${available ? "status-live" : ""}"><i></i>${status}</span></div>
@@ -19,7 +19,7 @@ function renderApps(filter = "all") {
       <h3>${escapeHtml(app.name)}</h3>
       <p>${escapeHtml(app.description)}</p>
       <div class="card-bottom"><span class="version">${escapeHtml(app.version)}</span>${action}</div>
-    </article>`;
+    </a>`;
   }).join("");
   if (!visible.length) grid.innerHTML = `<p class="empty-state">Bu kategoride henüz uygulama bulunmuyor.</p>`;
 }

@@ -1,0 +1,49 @@
+// Uygulama listesini bu dosyadan yönetin.
+// APK yayınladığınızda status değerini "available" yapın ve downloadUrl alanına
+// GitHub Releases üzerindeki APK bağlantısını ekleyin.
+window.UAL_APPS = [
+  {
+    id: "pvg",
+    name: "PVG Gallery",
+    category: "Fotoğraf ve gizlilik",
+    description: "Klasör düzeni, tam ekran görüntüleme ve biyometrik klasör kilidi odaklı özel galeri projesi.",
+    version: "Geliştirme aşamasında",
+    status: "development",
+    icon: "▧",
+    color: "violet",
+    downloadUrl: ""
+  },
+  {
+    id: "kartlarim",
+    name: "Kartlarım",
+    category: "Finans ve takip",
+    description: "Kredi kartı ekstrelerini, ödeme tarihlerini ve borç takibini düzenlemeye yönelik uygulama.",
+    version: "Geliştirme aşamasında",
+    status: "development",
+    icon: "▤",
+    color: "blue",
+    downloadUrl: ""
+  },
+  {
+    id: "yazboz",
+    name: "101 Yazboz",
+    category: "Oyun ve skor takibi",
+    description: "101 Okey oyunları için oyuncu, el ve puan takibi sunmayı hedefleyen yazboz uygulaması.",
+    version: "Planlama aşamasında",
+    status: "development",
+    icon: "▦",
+    color: "orange",
+    downloadUrl: ""
+  },
+  {
+    id: "borsa",
+    name: "Borsa Hesaplayıcı",
+    category: "Finans ve portföy",
+    description: "Yatırım portföyünü ve işlemleri tek ekranda takip etmeye yönelik Android uygulaması.",
+    version: "Planlama aşamasında",
+    status: "development",
+    icon: "⌁",
+    color: "green",
+    downloadUrl: ""
+  }
+];

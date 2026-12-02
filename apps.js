@@ -41,6 +41,7 @@ window.UAL_APPS = [
   {
     id: "yazboz",
     name: "YazBoz",
+    image: "assets/YazBoz.png",
     category: "Oyun ve skor takibi",
     description: "101 Okey oyunları için oyuncu, el ve puan takibi sunmayı hedefleyen yazboz uygulaması.",
     version: "Planlama aşamasında",

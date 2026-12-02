@@ -27,17 +27,17 @@ window.UAL_APPS = [
   downloadUrl: "assets/Kartlar%C4%B1m%20v1.0.apk"
 },
   {
-    id: "portfoyum",
-    name: "Portföyüm",
-    image: "assets/Portf%C3%B6y%C3%BCm.png",
-    category: "Finans ve portföy",
-    description: "Yatırım portföyünü ve işlemleri tek ekranda takip etmeye yönelik Android uygulaması.",
-    version: "Planlama aşamasında",
-    status: "development",
-    icon: "⌁",
-    color: "green",
-    downloadUrl: ""
-  },
+  id: "portfoyum",
+  name: "Portföyüm",
+  image: "assets/Portf%C3%B6y%C3%BCm.png",
+  category: "Finans ve portföy",
+  description: "Yatırım portföyünü ve işlemleri tek ekranda takip etmeye yönelik Android uygulaması.",
+  version: "Sürüm: 1.0",
+  status: "available",
+  icon: "⌁",
+  color: "green",
+  downloadUrl: "assets/Portf%C3%B6y%C3%BCm%20v1.0.apk"
+},
   {
     id: "yazboz",
     name: "YazBoz",

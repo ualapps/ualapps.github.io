@@ -15,15 +15,27 @@ window.UAL_APPS = [
     downloadUrl: "assets/galex-v1.2.apk",
   },
   {
-    id: "kartlarim",
-    name: "Kartlarım",
-    image: "assets/Kartlar%C4%B1m.png",
-    category: "Finans ve takip",
-    description: "Kredi kartı ekstrelerini, ödeme tarihlerini ve borç takibini düzenlemeye yönelik uygulama.",
-    version: "Geliştirme aşamasında",
+  id: "kartlarim",
+  name: "Kartlarım",
+  image: "assets/Kartlar%C4%B1m.png",
+  category: "Finans ve takip",
+  description: "Kredi kartı ekstrelerini, ödeme tarihlerini ve borç takibini düzenlemeye yönelik uygulama.",
+  version: "Sürüm: 1.0",
+  status: "available",
+  icon: "▤",
+  color: "blue",
+  downloadUrl: "assets/Kartlar%C4%B1m%20v1.0.apk"
+},
+  {
+    id: "portfoyum",
+    name: "Portföyüm",
+    image: "assets/Portf%C3%B6y%C3%BCm.png",
+    category: "Finans ve portföy",
+    description: "Yatırım portföyünü ve işlemleri tek ekranda takip etmeye yönelik Android uygulaması.",
+    version: "Planlama aşamasında",
     status: "development",
-    icon: "▤",
-    color: "blue",
+    icon: "⌁",
+    color: "green",
     downloadUrl: ""
   },
   {
@@ -35,18 +47,6 @@ window.UAL_APPS = [
     status: "development",
     icon: "▦",
     color: "orange",
-    downloadUrl: ""
-  },
-  {
-    id: "portfoyum",
-    name: "Portföyüm",
-    image: "assets/Portf%C3%B6y%C3%BCm.png",
-    category: "Finans ve portföy",
-    description: "Yatırım portföyünü ve işlemleri tek ekranda takip etmeye yönelik Android uygulaması.",
-    version: "Planlama aşamasında",
-    status: "development",
-    icon: "⌁",
-    color: "green",
     downloadUrl: ""
   }
 ];

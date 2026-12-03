@@ -12,7 +12,7 @@ window.UAL_APPS = [
     status: "available",
     icon: "▧",
     color: "violet",
-    downloadUrl: "assets/galex-v1.2.apk",
+    downloadUrl: "assets/GaleX-v1.2.apk",
   },
   {
   id: "kartlarim",

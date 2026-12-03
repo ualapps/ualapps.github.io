@@ -32,3 +32,75 @@
   position: relative;
   z-index: 1;
 }
+
+.feedback-banner {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 24px;
+  padding: 23px 26px;
+  border: 1px solid rgba(169, 149, 255, 0.34);
+  border-radius: 18px;
+  background:
+    radial-gradient(circle at 75% 0%, rgba(117, 76, 255, 0.24), transparent 38%),
+    linear-gradient(110deg, #211d43, #17283d 72%, #17323d);
+  box-shadow: 0 14px 42px rgba(78, 62, 180, 0.18);
+}
+
+.feedback-copy {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.feedback-icon {
+  flex: 0 0 50px;
+  width: 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  color: #fff;
+  font-size: 23px;
+  background: linear-gradient(135deg, #a58dff, #6445df);
+  box-shadow: 0 8px 24px rgba(119, 85, 233, 0.38);
+}
+
+.feedback-banner h2 {
+  margin: 4px 0 2px;
+  font-size: 20px;
+  letter-spacing: -0.6px;
+}
+
+.feedback-banner p {
+  margin: 0;
+  color: #bac4d5;
+  font-size: 12px;
+}
+
+.feedback-button {
+  position: relative;
+  flex: 0 0 auto;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+@media (max-width: 760px) {
+  .feedback-banner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 18px;
+    padding: 20px;
+  }
+
+  .feedback-banner h2 {
+    font-size: 18px;
+  }
+
+  .feedback-button {
+    align-self: flex-start;
+  }
+}

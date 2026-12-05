@@ -31,7 +31,7 @@ window.UAL_APPS = [
   name: "Portföyüm",
   image: "assets/Portf%C3%B6y%C3%BCm.png",
   category: "Finans ve portföy",
-  description: "Yatırım portföyünü ve işlemleri tek ekranda takip etmeye yönelik Android uygulaması.",
+  description: "Borsa İstanbul yatırım portföyünü ve işlemleri tek ekranda takip etmeye yönelik Android uygulaması.",
   version: "Sürüm: 1.0",
   status: "available",
   icon: "⌁",

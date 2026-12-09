@@ -104,3 +104,13 @@
     align-self: flex-start;
   }
 }
+
+.card-bottom {
+  flex-wrap: wrap;
+}
+
+.update-date {
+  color: #8491a8;
+  font-size: 10px;
+  white-space: nowrap;
+}

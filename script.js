@@ -20,7 +20,11 @@ function renderApps(filter = "all") {
     ? `<a class="card-detail-link" href="galex.html" style="color: inherit; text-decoration: none;">${escapeHtml(app.name)}</a>`
     : escapeHtml(app.name)}</h3>
   <p>${escapeHtml(app.description)}</p>
-  <div class="card-bottom"><span class="version">${escapeHtml(app.version)}</span>${action}</div>
+  <div class="card-bottom">
+  <span class="version">${escapeHtml(app.version)}</span>
+  <span class="update-date">Güncelleme: ${escapeHtml(app.updateDate)}</span>
+  ${action}
+</div>
 </article>`;
   }).join("");
   if (!visible.length) grid.innerHTML = `<p class="empty-state">Bu kategoride henüz uygulama bulunmuyor.</p>`;

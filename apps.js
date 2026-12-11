@@ -43,15 +43,15 @@ window.UAL_APPS = [
 },
   {
     id: "yazboz",
-    name: "YazBoz",
-    image: "assets/YazBoz.png",
+    name: "Skor YazBoz",
+    image: "assets/Skor%20YazBoz.png",
     category: "Oyun ve skor takibi",
-    description: "101, Okey, Batak, Tabu gibi en çok bilinen oyunlar için oyuncu, el ve puan takibi sunmayı hedefleyen yazboz uygulaması.",
-    version: "Planlama aşamasında",
-    updateDate: "Yakında...",
-    status: "development",
-    icon: "▦",
-    color: "orange",
-    downloadUrl: ""
+    description: "101, Okey, Batak, Tabu, Voleybol, Satranç gibi en çok bilinen oyunlar için oyuncu, el ve puan takibi sunmayı hedefleyen skor ve yazboz uygulaması.",
+    version: "Sürüm: 1.0",
+  updateDate: "11.12.2026",
+  status: "available",
+  icon: "▦",
+  color: "orange",
+  downloadUrl: "assets/Skor%20YazBoz%20v1.0.apk"
   }
 ];

@@ -46,7 +46,7 @@ window.UAL_APPS = [
     name: "Skor YazBoz",
     image: "assets/Skor%20YazBoz.png",
     category: "Oyun ve skor takibi",
-    description: "101, Okey, Batak, Tabu, Voleybol, Satranç gibi en çok bilinen oyunlar için oyuncu, el ve puan takibi sunmayı hedefleyen skor ve yazboz uygulaması.",
+    description: "101, Okey, Batak, Tabu, Voleybol, Satranç gibi en çok bilinen oyunlar için skor, süre, oyuncu, el ve puan takibi sunmayı hedefleyen skor ve yazboz uygulaması.",
     version: "Sürüm: 1.0",
   updateDate: "11.12.2026",
   status: "available",

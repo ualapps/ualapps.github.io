@@ -8,7 +8,7 @@ window.UAL_APPS = [
   name: "GaleX",
   image: "assets/galex-icon.png",
     category: "Fotoğraf ve gizlilik",
-    description: "Klasör düzeni, tam ekran görüntüleme ve biyometrik klasör kilidi odaklı özel galeri projesi.",
+    description: "GaleX, fotoğraf ve videolarını daha fazla gizlilikle saklamak isteyenler için geliştirilmiş bir galeri uygulamasıdır.",
     version: "Sürüm: 1.2",
     updateDate: "03.12.2026",
     status: "available",

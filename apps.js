@@ -61,11 +61,11 @@ window.UAL_APPS = [
     image: "assets/Personel%20Takip%20Logo.png",
     category: "Personel ve takip",
     description: "Bu uygulama Okul yöneticileri için geliştirilmiştir. Uygulamanın amacı, rapor, izin ya da görevlendirmeler nedeniyle okula gelmeyen öğretmenlerin bilgilerini kaydedip takip etmek ve ilgili öğretmenlerin boş derslerini takip etmeyi kolaylaştırmaktır.",
-    version: "Planlama aşamasında",
-    updateDate: "Yakında...",
-    status: "development",
+    version: "Sürüm: 1.3",
+    updateDate: "15.12.2026",
+    status: "available",
     icon: "👤",
     color: "violet",
-    downloadUrl: ""
+    downloadUrl: "assets/Personel%20Takip%20v1.3.apk"
   }
 ];

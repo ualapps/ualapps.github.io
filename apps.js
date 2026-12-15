@@ -3,6 +3,18 @@
 // GitHub Releases üzerindeki APK bağlantısını ekleyin.
 window.UAL_APPS = [
   {
+    id: "personel-takip",
+    name: "Personel Takip",
+    category: "Personel ve takip",
+    description: "Personel bilgilerini ve çalışma kayıtlarını takip etmeye yönelik Android uygulaması.",
+    version: "Planlama aşamasında",
+    updateDate: "Yakında...",
+    status: "development",
+    icon: "👤",
+    color: "violet",
+    downloadUrl: ""
+  },
+  {
   id: "galex",
   name: "GaleX",
   image: "assets/galex-icon.png",

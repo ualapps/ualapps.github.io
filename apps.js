@@ -1,19 +1,8 @@
 // Uygulama listesini bu dosyadan yönetin.
 // APK yayınladığınızda status değerini "available" yapın ve downloadUrl alanına
 // GitHub Releases üzerindeki APK bağlantısını ekleyin.
+// Yeni uygulamaları listenin sonuna ekleyin.
 window.UAL_APPS = [
-  {
-    id: "personel-takip",
-    name: "Personel Takip",
-    category: "Personel ve takip",
-    description: "Personel bilgilerini ve çalışma kayıtlarını takip etmeye yönelik Android uygulaması.",
-    version: "Planlama aşamasında",
-    updateDate: "Yakında...",
-    status: "development",
-    icon: "👤",
-    color: "violet",
-    downloadUrl: ""
-  },
   {
   id: "galex",
   name: "GaleX",
@@ -65,5 +54,18 @@ window.UAL_APPS = [
   icon: "▦",
   color: "orange",
   downloadUrl: "assets/Skor%20YazBoz%20v1.0.apk"
+  },
+  {
+    id: "personel-takip",
+    name: "Personel Takip",
+    image: "assets/Personel%20Takip%20Logo.png",
+    category: "Personel ve takip",
+    description: "Personel bilgilerini ve çalışma kayıtlarını takip etmeye yönelik Android uygulaması.",
+    version: "Planlama aşamasında",
+    updateDate: "Yakında...",
+    status: "development",
+    icon: "👤",
+    color: "violet",
+    downloadUrl: ""
   }
 ];

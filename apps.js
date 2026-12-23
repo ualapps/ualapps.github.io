@@ -22,12 +22,12 @@ window.UAL_APPS = [
   image: "assets/Kartlar%C4%B1m.png",
   category: "Finans ve takip",
   description: "Kredi kartı ekstrelerini, ödeme tarihlerini ve borç takibini düzenlemeye yönelik uygulama.",
-  version: "Sürüm: 1.0",
-  updateDate: "09.12.2026",  
+  version: "Sürüm: 1.1",
+  updateDate: "23.12.2026",  
   status: "available",
   icon: "▤",
   color: "blue",
-  downloadUrl: "assets/Kartlar%C4%B1m%20v1.0.apk"
+  downloadUrl: "assets/Kartlar%C4%B1m%20v1.1.apk"
 },
   {
   id: "portfoyum",

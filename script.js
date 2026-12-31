@@ -56,7 +56,7 @@ function renderDetail(app) {
     portfoyum: ['portfoyum', 7],
     yazboz: ['skor-yazboz', 8],
     personel-takip': ['personel-takip', 8],
-    notdefteri: ['notdefteri', 12],
+    notdefteri: ['notdefteri', 12]
   };
   const gallery = galleries[app.id];
   const images = gallery ? Array.from({length: gallery[1]}, (_, i) => `assets/screenshots/${gallery[0]}/${String(i + 1).padStart(2, '0')}.jpg`) : [];

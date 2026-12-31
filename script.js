@@ -55,7 +55,7 @@ function renderDetail(app) {
     kartlarim: ['kartlarim', 9],
     portfoyum: ['portfoyum', 7],
     yazboz: ['skor-yazboz', 8],
-    personel-takip': ['personel-takip', 8],
+    'personel-takip': ['personel-takip', 8],
     notdefteri: ['notdefteri', 12]
   };
   const gallery = galleries[app.id];

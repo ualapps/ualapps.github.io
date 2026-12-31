@@ -67,5 +67,18 @@ window.UAL_APPS = [
     icon: "👤",
     color: "violet",
     downloadUrl: "assets/Personel%20Takip%20v1.4.apk"
+  },
+    {
+    id: "notdefteri",
+    name: "Not Defteri",
+    image: "assets/Not%20Defteri.png",
+    category: "Not alma ve düzenleme",
+    description: "Notlarınızı kolayca oluşturup düzenlemenizi sağlayan Android uygulaması.",
+    version: "Sürüm: 1.0",
+    updateDate: "31.12.2026",
+    status: "available",
+    icon: "▤",
+    color: "blue",
+    downloadUrl: "assets/Not%20Defteri%20v1.0.apk"
   }
 ];

@@ -73,7 +73,7 @@ window.UAL_APPS = [
     name: "Not Defteri",
     image: "assets/Not%20Defteri.png",
     category: "Öğretmenin Dijital Not Defteri",
-    description: "Öğretmenlerin ders sırasında yoklama, ödev kontrolü gibi işlemlerini kolayca not alabilmesini ve dönem boyunca kaydetmesini sağlayan Android uygulaması.",
+    description: "Öğretmenlerin ders sırasında yoklama, ödev kontrolü gibi işlemlerini kolayca not alabilmesini ve dönem boyunca kaydetmesini, ders programını kolayca takip edebilmesini sağlayan Android uygulaması.",
     version: "Sürüm: 1.0",
     updateDate: "01.01.2027",
     status: "available",

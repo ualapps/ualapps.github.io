@@ -75,7 +75,7 @@ window.UAL_APPS = [
     category: "Öğretmenin Dijital Not Defteri",
     description: "Öğretmenlerin ders sırasında yoklama, ödev kontrolü gibi işlemlerini kolayca not alabilmesini ve dönem boyunca kaydetmesini sağlayan Android uygulaması.",
     version: "Sürüm: 1.0",
-    updateDate: "31.12.2026",
+    updateDate: "01.01.2027",
     status: "available",
     icon: "▤",
     color: "blue",
